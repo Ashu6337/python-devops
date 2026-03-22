@@ -1,0 +1,6 @@
+{
+  "app": "health",
+  "version": "1.0",
+  "enabled": true,
+  "servers": ["web1", "web2"]
+}
