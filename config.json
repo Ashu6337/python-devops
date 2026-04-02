@@ -1,6 +1,11 @@
 {
-  "app": "health",
-  "version": "1.0",
-  "enabled": true,
-  "servers": ["web1", "web2"]
+  "app": {
+    "name": "DevOpsApp",
+    "version": "1.0"
+  },
+  "environment": "production",
+  "database": {
+    "host": "localhost",
+    "port": 3306
+  }
 }
